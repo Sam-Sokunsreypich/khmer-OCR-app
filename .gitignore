@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# Trained models
+backend/khmer-ocr-final-v3/
+*.safetensors
+*.bin
+*.pt
+*.pth
